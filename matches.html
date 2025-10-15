@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расписание матчей - ХК Авангард</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <a href="index.html" class="logo">
+                    <div class="logo__img">🏒</div>
+                    <span class="logo__text">АВАНГАРД</span>
+                </a>
+            </div>
+            <nav class="header__nav">
+                <ul class="nav">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link">Главная</a>
+                    </li>
+                    <li class="nav__item nav__item--active">
+                        <a href="matches.html" class="nav__link">Матчи</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="team.html" class="nav__link">Команда</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="https://shop.hawk.ru" class="nav__link">Магазин</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="page-header">
+            <div class="page-header__container">
+                <h1 class="page-header__title">Расписание матчей</h1>
+                <p class="page-header__text">Все игры ХК "Авангард" в сезоне 2023-2024</p>
+            </div>
+        </section>
+
+        <section class="matches">
+            <div class="matches__container">
+                <div class="matches__filters">
+                    <button class="matches__filter matches__filter--active" data-filter="all">Все матчи</button>
+                    <button class="matches__filter" data-filter="home">Домашние</button>
+                    <button class="matches__filter" data-filter="away">Выездные</button>
+                </div>
+
+                <div class="matches__list">
+                    <div class="match match--home match--completed match-card--clickable" data-match-id="1">
+                        <div class="match__date">
+                            <span class="match__day">15</span>
+                            <span class="match__month">мар</span>
+                        </div>
+                        <div class="match__info">
+                            <div class="match__teams">
+                                <div class="match__team match__team--home">
+                                    <span class="match__team-name">Авангард</span>
+                                    <span class="match__team-logo">🏒</span>
+                                </div>
+                                <div class="match__score">
+                                    <span class="match__score-home">4</span>
+                                    <span class="match__score-divider">:</span>
+                                    <span class="match__score-away">2</span>
+                                </div>
+                                <div class="match__team match__team--away">
+                                    <span class="match__team-logo">🏒</span>
+                                    <span class="match__team-name">СКА</span>
+                                </div>
+                            </div>
+                            <div class="match__details">
+                                <span class="match__tournament">КХЛ • Регулярный чемпионат</span>
+                                <span class="match__arena">Арена Газпром • 12,000 зрителей</span>
+                            </div>
+                        </div>
+                        <div class="match__status match__status--win">Победа</div>
+                    </div>
+
+                    <div class="match match--away match--completed match-card--clickable" data-match-id="2">
+                        <div class="match__date">
+                            <span class="match__day">12</span>
+                            <span class="match__month">мар</span>
+                        </div>
+                        <div class="match__info">
+                            <div class="match__teams">
+                                <div class="match__team match__team--home">
+                                    <span class="match__team-name">ЦСКА</span>
+                                    <span class="match__team-logo">🏒</span>
+                                </div>
+                                <div class="match__score">
+                                    <span class="match__score-home">1</span>
+                                    <span class="match__score-divider">:</span>
+                                    <span class="match__score-away">3</span>
+                                </div>
+                                <div class="match__team match__team--away">
+                                    <span class="match__team-logo">🏒</span>
+                                    <span class="match__team-name">Авангард</span>
+                                </div>
+                            </div>
+                            <div class="match__details">
+                                <span class="match__tournament">КХЛ • Регулярный чемпионат</span>
+                                <span class="match__arena">ЦСКА Арена • 10,500 зрителей</span>
+                            </div>
+                        </div>
+                        <div class="match__status match__status--win">Победа</div>
+                    </div>
+
+                    <div class="match match--home match--completed match-card--clickable" data-match-id="3">
+                        <div class="match__date">
+                            <span class="match__day">08</span>
+                            <span class="match__month">мар</span>
+                        </div>
+                        <div class="match__info">
+                            <div class="match__teams">
+                                <div class="match__team match__team--home">
+                                    <span class="match__team-name">Авангард</span>
+                                    <span class="match__team-logo">🏒</span>
+                                </div>
+                                <div class="match__score">
+                                    <span class="match__score-home">2</span>
+                                    <span class="match__score-divider">:</span>
+                                    <span class="match__score-away">2</span>
+                                </div>
+                                <div class="match__team match__team--away">
+                                    <span class="match__team-logo">🏒</span>
+                                    <span class="match__team-name">Металлург</span>
+                                </div>
+                            </div>
+                            <div class="match__details">
+                                <span class="match__tournament">КХЛ • Регулярный чемпионат</span>
+                                <span class="match__arena">Арена Газпром • 11,800 зрителей</span>
+                                <span class="match__overtime">Буллиты: 3-2</span>
+                            </div>
+                        </div>
+                        <div class="match__status match__status--win">Победа</div>
+                    </div>
+
+                    <div class="match match--away match--upcoming match-card--clickable" data-match-id="4">
+                        <div class="match__date">
+                            <span class="match__day">20</span>
+                            <span class="match__month">мар</span>
+                        </div>
+                        <div class="match__info">
+                            <div class="match__teams">
+                                <div class="match__team match__team--home">
+                                    <span class="match__team-name">Ак Барс</span>
+                                    <span class="match__team-logo">🏒</span>
+                                </div>
+                                <div class="match__score">
+                                    <span class="match__time">19:30</span>
+                                </div>
+                                <div class="match__team match__team--away">
+                                    <span class="match__team-logo">🏒</span>
+                                    <span class="match__team-name">Авангард</span>
+                                </div>
+                            </div>
+                            <div class="match__details">
+                                <span class="match__tournament">КХЛ • Регулярный чемпионат</span>
+                                <span class="match__arena">Татнефть Арена</span>
+                            </div>
+                        </div>
+                        <div class="match__status match__status--upcoming">Будет</div>
+                    </div>
+
+                    <div class="match match--home match--upcoming match-card--clickable" data-match-id="5">
+                        <div class="match__date">
+                            <span class="match__day">25</span>
+                            <span class="match__month">мар</span>
+                        </div>
+                        <div class="match__info">
+                            <div class="match__teams">
+                                <div class="match__team match__team--home">
+                                    <span class="match__team-name">Авангард</span>
+                                    <span class="match__team-logo">🏒</span>
+                                </div>
+                                <div class="match__score">
+                                    <span class="match__time">19:00</span>
+                                </div>
+                                <div class="match__team match__team--away">
+                                    <span class="match__team-logo">🏒</span>
+                                    <span class="match__team-name">Салават Юлаев</span>
+                                </div>
+                            </div>
+                            <div class="match__details">
+                                <span class="match__tournament">КХЛ • Регулярный чемпионат</span>
+                                <span class="match__arena">Арена Газпром</span>
+                            </div>
+                        </div>
+                        <div class="match__status match__status--upcoming">Будет</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__info">
+                <div class="footer__logo">
+                    <div class="footer__logo-img">🏒</div>
+                    <span class="footer__logo-text">ХК АВАНГАРД</span>
+                </div>
+                <p class="footer__address">г. Омск, ул. Лукашевича, 35<br>Арена Газпром</p>
+            </div>
+            <div class="footer__links">
+                <a href="index.html" class="footer__link">Главная</a>
+                <a href="matches.html" class="footer__link">Матчи</a>
+                <a href="team.html" class="footer__link">Команда</a>
+                <a href="shop.html" class="footer__link">Магазин</a>
+            </div>
+            <div class="footer__social">
+                <a href="#" class="footer__social-link">VK</a>
+                <a href="#" class="footer__social-link">Telegram</a>
+                <a href="#" class="footer__social-link">YouTube</a>
+            </div>
+        </div>
+        <div class="footer__copyright">
+            <p class="footer__copyright-text">&copy; 2024 Хоккейный клуб "Авангард". Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
